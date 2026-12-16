@@ -54,7 +54,7 @@ Wenn eine Funktion ausfällt, beschreibe bitte den Vorgang und nenne möglichst 
 
 Die Datenschutzerklärung erläutert die Verarbeitung von Daten in der App und bei beteiligten Diensten. Diese Nutzungsbedingungen sind keine Einwilligung in die Verarbeitung personenbezogener Daten.
 
-Alex Ovcinnikov
+Alex Ovcinnikov, Theodor-Fontane-Str. 28, 09127 Chemnitz, Deutschland
 kroxoko@gmail.com
 
 Datenschutzerklärung · https://krixoko.github.io/karaokelive-privacy/de.html

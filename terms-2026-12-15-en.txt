@@ -54,7 +54,7 @@ If a feature fails, please describe what happened and include the app version if
 
 The privacy policy explains which data the app and associated services process. These terms do not constitute consent to processing personal data.
 
-Alex Ovcinnikov
+Alex Ovcinnikov, Theodor-Fontane-Str. 28, 09127 Chemnitz, Germany
 kroxoko@gmail.com
 
 Privacy policy · https://krixoko.github.io/karaokelive-privacy/index.html
